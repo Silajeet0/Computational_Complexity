@@ -1,0 +1,11 @@
+k=2
+start=q0
+halt=qh
+
+q0,0,b -> q0,0,0,R,R
+
+q0,1,b -> q0,1,1,R,R
+
+q0,b,b -> qh,b,b,S,S
+
+X=01101001
